@@ -3,6 +3,8 @@
 **Autor: José Ángel Maldonado Guzmán**
 Ingeniería en Computación · UAEMex Valle de Chalco
 
+**Demo en vivo:** https://jeonhokookjamg.github.io/detector-enfermedades-plantas/ — sube la foto de una hoja y el modelo entrenado la diagnostica directamente en tu navegador, sin servidores.
+
 Un programa de Machine Learning que, dada la **foto de una hoja**, dice de qué planta es y si está sana o qué enfermedad tiene.
 
 ## ¿Qué detecta?
